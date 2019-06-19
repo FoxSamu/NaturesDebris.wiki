@@ -1,1 +1,1 @@
-Welcome to the TheModernity wiki!
+Welcome to the Modernity github wiki! Here you will find information about how to report bugs, request features, to become contributor and any other development related things. Information about the mod itself could be found on our fandom pages: https://the-modernity.fandom.com/.

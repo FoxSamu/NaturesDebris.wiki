@@ -32,5 +32,5 @@ Translations are always appreciated. You can submit a translation by copying an 
 # Becoming a member of the development team
 Currently, I'm the only one developing this mod (me = RedGalaxySoftware, aka RGSW). I can do this myself, but if you're a modder and want to be a team member, you can contact me on the [discord server](https://discord.gg/YvyzTFf) (send me a private message if you want). Before I'll make you a member, I want to get you a bit introduced in what I'm working on and which guidelines should be followed, what you may and what you may not do. If I can use your help, I'll make you a member and you'll get an official credit.
 
-# Open source
-Note that every contribution is voluntary. Everything is open source and publicly available. If you don't want your contributed content to be publicly available, you must not contribute it. Also note that every contribution is voluntary: I'm not going to pay for any contribution. This also applies to members of the dev team.
+# Notes
+Note that everything is open source and publicly available, so every contribution you make will be publicly available. If you don't want your contributed content to be publicly available, you must not contribute it. Also note that every contribution is voluntary: I'm not going to pay for any contribution. This also applies to dev team members.

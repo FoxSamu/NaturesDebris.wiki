@@ -45,6 +45,7 @@ Distribution is, regardless of the above conditions, always strictly forbidden
 - when the _distributor_ is not a person;
 - when the _owner_ does not know about the _distribution_;
 - when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly;
+- when the _distribution_ is distributed under another license than this license;
 - or **WHEN _RGSW_ OR ANOTHER _OWNER_ HAS/HAVE FORBIDDEN THE _DISTRIBUTOR_ OF DISTRIBUTING _THIS MOD_ OR ITS _SOURCES_ IN ANY OTHER KIND OR FORM!**.
 
 ## Derivative works and/or modification
@@ -57,10 +58,3 @@ _Contribution_ to _this mod_ or its _sources_ is allowed under the following con
 - The _contributor_ may NOT contribute when _RGSW_ or another _owner_ has forbidden the _contributor_ to contribute.
 - The _contribution_ is not voluntary.
 By contributing, _contributors_ automatically agree that _RGSW_ and/or the _owner_ shares this contribution.
-
-## Apache Licence v2.0
-Other terms that are not covered in this document, are covered in the Apache License, Version 2.0. You may obtain a copy of the Apache License v2.0 at:
-
-- http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software distributed under the Apache License v2.0 is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the Apache License v2.0 for the specific language governing permissions and limitations under the Apache License v2.0.

@@ -1,4 +1,11 @@
 # Copyright &copy; 2019-2020 RedGalaxy
+<b>
+All rights reserved.<br>
+Do not redistribute.
+</b>
+
+***
+# TERMS AND CONDITIONS
 
 ## Definitions
 Usages of definitions are _emphasized_.
@@ -51,19 +58,9 @@ _Contribution_ to _this mod_ or its _sources_ is allowed under the following con
 - The _contribution_ is not voluntary.
 By contributing, _contributors_ automatically agree that _RGSW_ and/or the _owner_ shares this contribution.
 
-## Other license.
-Other terms that are not covered in this document, are covered in the Apache License 2.0.
-
-Copyright 2019-2020 Red Galaxy
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+## Apache Licence v2.0
+Other terms that are not covered in this document, are covered in the Apache License, Version 2.0. You may obtain a copy of the Apache License v2.0 at:
 
 - http://www.apache.org/licenses/LICENSE-2.0
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+Unless required by applicable law or agreed to in writing, software distributed under the Apache License v2.0 is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the Apache License v2.0 for the specific language governing permissions and limitations under the Apache License v2.0.

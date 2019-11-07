@@ -3,5 +3,5 @@ Welcome to the Modernity GitHub wiki! Here you can find information about how to
 ### Links
 - Wiki: https://the-modernity.fandom.com/
 - Discord: https://discord.gg/YvyzTFf
-- Github: https://github.com/RedGalaxySoftware/TheModernity
+- Github: https://github.com/RedGalaxySW/TheModernity
 - CurseForge: https://www.curseforge.com/minecraft/mc-mods/the-modernity

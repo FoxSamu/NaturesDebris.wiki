@@ -1,0 +1,69 @@
+# Copyright &copy; 2019-2020 RedGalaxy
+
+## Definitions
+Usages of definitions are _emphasized_.
+- **MOD**: A piece of software that interfaces with the Minecraft client and/or server to add, change or remove certain original functionality.
+- **OWNER**: The authors and/or copyright holders of _The Modernity_ and all its _sources_.
+- **RED GALAXY**: The team name of the _owner_.
+- **(THE) MODERNITY**, **THE MOD** or **THIS MOD**: The original _mod_ that is legally distributed by the _owner_ - _Red Galaxy_ - under the name "The Modernity" or any other relevant name. This is the _mod_ these terms apply to.
+- **MOJANG**: Mojang A.B. - The original authors and/or copyright holders of Minecraft.
+- **USER**: End user of _The Modernity_ - A person that installs the _The Modernity_.
+- **FORGE**: Minecraft Forge - The authors of the Forge API, or the Forge API itself.
+- **VANILLA**: The default version or behaviour of Minecraft, either client or server, without any _mod_, nor _Forge_, installed.
+- **RGSW**: The project manager, original creator and author, and a legal _owner_ of _The Modernity_.
+- **(THE) SOURCES**: Anything that is part of the available source code of _this mod_, that is under the copyright of the _owner_.
+- **DISTRIBUTOR**: A person or other legal entity that shares and/or spreads any file that belongs to _this mod_ or its _sources_, either legally or illegally.
+- **DISTRIBUTION**: The sharing and/or spreading of any files that belong to _this mod_, including its _sources_, either legally or illegally.
+- **MOD PACK**: A collection of _mod_s that are meant to interface with Minecraft and each other.
+- **CONTRIBUTION**: Legal modification of or the suggestion of modifications to _this mod_ and/or its _sources_.
+- **CONTRIBUTOR**: A person or other legal entity that legally modifies or suggests modifications to _this mod_ and/or its _sources_.
+
+## Liability
+_THE MODERNITY_ IS PROVIDED 'AS IS' WITHOUT ANY WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE _OWNER_ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH _THE MODERNITY_ OR THE USE OR OTHER DEALINGS IN _THIS MOD_.
+
+Unless explicitly stated in a file itself, or in a file named `NOTICE.txt`, `NOTICE.md` or `package-info.java` on behalf of the corresponding file, _RGSW_ and _Red Galaxy_ have full rights over _this mod_ and its _sources_, under the copyright terms when purchasing Minecraft (http://www.minecraft.net/copyright.jsp), despite the use of _Mojang_'s code. The use of _Forge_'s code by the _owner_ is completely legal.
+
+## Use
+Installation, either automatically or manually, and the use of _this mod_ (not _the sources_) are given to the _user_ unless _RGSW_ or the _owner_ have forbidden that _user_ to use _this mod_.
+
+## _Distribution_ and redistribution
+_Distribution_ of _this mod_ or its _sources_ is strictly forbidden for every person or other legal entity except when one or more of the following conditions apply to the _distributor_. _Distribution_ is only legal
+- when the _distributor_ is a legal member of the _owner_;
+- when the _distributor_ has a written and valid permission of the _owner_ and may be subject to certain terms;
+- when the _distributor_ is _RGSW_;
+- when the kind of _distribution_ is via a _mod pack_ on CurseForge, but only when the _owner_ is informed;
+- or when the _distribution_ is on the original CurseForge page of _The Modernity_.
+
+Distribution is, regardless of the above conditions, always strictly forbidden
+- when the _distributor_ is not a person;
+- when the _owner_ does not know about the _distribution_;
+- when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly;
+- or **WHEN _RGSW_ OR ANOTHER _OWNER_ HAS/HAVE FORBIDDEN THE _DISTRIBUTOR_ OF DISTRIBUTING _THIS MOD_ OR ITS _SOURCES_ IN ANY OTHER KIND OR FORM!**.
+
+## Derivative works and/or modification
+_This mod_ and its _sources_ are provided freely and may be downloaded, decompiled and modified for private use, either with a decompiler or a bytecode editor, or by cloning the public source code into a local repository. Public _distribution_s of modified versions of _this mod_ are covered by the above statement about _distribution_, under the header "_Distribution_ and/or redistribution". **THE _OWNER_ IS NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BY MODIFYING, EXECUTING, USING OR RUNNING MODIFIED VERSIONS OF _THIS MOD_ AND/OR ITS _SOURCES_!**
+
+## _Contribution_
+_Contribution_ to _this mod_ or its _sources_ is allowed under the following conditions:
+- The _contributor_ must suggest modifications using Issues or Pull Requests on GitHub.
+- The _contributor_ must follow the contribution guidelines.
+- The _contributor_ may NOT contribute when _RGSW_ or another _owner_ has forbidden the _contributor_ to contribute.
+- The _contribution_ is not voluntary.
+By contributing, _contributors_ automatically agree that _RGSW_ and/or the _owner_ shares this contribution.
+
+## Other license.
+Other terms that are not covered in this document, are covered in the Apache License 2.0.
+
+Copyright 2019-2020 Red Galaxy
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+- http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.

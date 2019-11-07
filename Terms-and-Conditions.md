@@ -1,4 +1,4 @@
-# Copyright &copy; 2019-2020 RedGalaxy
+# Copyright &copy; 2019-2020 RedGalaxy and other owners
 <b>
 All rights reserved.<br>
 Do not redistribute.

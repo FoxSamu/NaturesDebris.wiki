@@ -21,7 +21,7 @@ Usages of definitions are _emphasized_.
 - **(THE) SOURCES**: Anything that is part of the available source code of _this mod_, that is under the copyright of the _owner_.
 - **DISTRIBUTOR**: A person or other legal entity that shares and/or spreads any file that belongs to _this mod_ or its _sources_, either legally or illegally.
 - **DISTRIBUTION**: The sharing and/or spreading of any files that belong to _this mod_, including its _sources_, either legally or illegally.
-- **MOD PACK**: A collection of _mod_s that are meant to interface with Minecraft and each other.
+- **MOD PACK**: A collection of _mods_ that are meant to interface with Minecraft and each other.
 - **CONTRIBUTION**: Legal modification of or the suggestion of modifications to _this mod_ and/or its _sources_.
 - **CONTRIBUTOR**: A person or other legal entity that legally modifies or suggests modifications to _this mod_ and/or its _sources_.
 
@@ -41,7 +41,7 @@ _Distribution_ of _this mod_ or its _sources_ is strictly forbidden for every pe
 - when the kind of _distribution_ is via a _mod pack_ on CurseForge, but only when the _owner_ is informed;
 - or when the _distribution_ is on the original CurseForge page of _The Modernity_ or the GitHub releases page of this GitHub repository.
 
-Distribution is, regardless of the above conditions, always strictly forbidden
+Distribution is, regardless of the above conditions, unless the _distributor_ is _RGSW_, always strictly forbidden
 - when the _distributor_ is not a person;
 - when the _owner_ does not know about the _distribution_;
 - when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly;
@@ -51,7 +51,7 @@ Distribution is, regardless of the above conditions, always strictly forbidden
 When one or more files that are covered by these terms and conditions are distributed illegally, including _sources_ and binaries, modified or not, users may freely ignore any terms and conditions that "cover" the corresponding files. If the _RGSW_ or another _owner_ asks a user to share an illegally distributed file, the user MUST share that file, regardless of the terms and conditions of the illegal _distributor_.
 
 ## Derivative works and/or modification
-_This mod_ and its _sources_ are provided freely and may be downloaded, decompiled and modified for private use, either with a decompiler or a bytecode editor, or by cloning the public source code into a local repository. Public _distribution_s of modified versions of _this mod_ are covered by the above statement about _distribution_, under the header "_Distribution_ and/or redistribution". **THE _OWNER_ IS NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BY MODIFYING, EXECUTING, USING OR RUNNING MODIFIED VERSIONS OF _THIS MOD_ AND/OR ITS _SOURCES_!**
+_This mod_ and its _sources_ are provided freely and may be downloaded, decompiled and modified for private use, either with a decompiler or a bytecode editor, or by cloning the public source code into a local repository. Public _distributions_ of modified versions of _this mod_ are covered by the above statement about _distribution_, under the header "_Distribution_ and/or redistribution". **THE _OWNER_ IS NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BY MODIFYING, EXECUTING, USING OR RUNNING MODIFIED VERSIONS OF _THIS MOD_ AND/OR ITS _SOURCES_!**
 
 ## _Contribution_
 _Contribution_ to _this mod_ or its _sources_ is allowed under the following conditions:
@@ -59,7 +59,9 @@ _Contribution_ to _this mod_ or its _sources_ is allowed under the following con
 - The _contributor_ must follow the contribution guidelines.
 - The _contributor_ may NOT contribute when _RGSW_ or another _owner_ has forbidden the _contributor_ to contribute.
 - The _contribution_ is not voluntary.
-By contributing, _contributors_ automatically agree that _RGSW_ and/or the _owner_ shares this contribution.
+By contributing, _contributors_ automatically agree that _RGSW_ or another _owner_ shares and distributes this contribution legally.
 
 ## Signature
-The released binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _The Modernity_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
+The binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _The Modernity_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
+
+END OF TERMS AND CONDITIONS.

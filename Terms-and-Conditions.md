@@ -64,4 +64,5 @@ By contributing, _contributors_ automatically agree that _RGSW_ or another _owne
 ## Signature
 The binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _The Modernity_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
 
+***
 END OF TERMS AND CONDITIONS.

@@ -1,5 +1,5 @@
 There are two ways to report bus or request features:
-- Via GitHub: https://github.com/RedGalaxySW/TheModernity/issues
+- Via GitHub: https://github.com/RedGalaxyDev/TheModernity/issues
 - Via Discord: https://discord.gg/m2dqMdn
 
 ## Via GitHub (preferred)

@@ -77,8 +77,11 @@ As you can see, the second case uses only 6 I/O operations while the first case 
 
 # Drawbacks
 - A drawback of the random-order technique is that reading takes a little more performance as we need to seek back and forth throughout the file to read and write data. This is, however, only a fraction of the performance we've saved by using this technique. 
-- We need the ability to read back and forth throughout a BMF binary. This is possible for buffers and files (via `java.io.RandomAccessFile`), and some other streaming channels, but in most cases, the binary needs to be buffered before it can be read as a BMF format.
-- Currently, the sector size and compression type of a file are not stored in the BMF binary itself. BMF does not store a version number either. This does not allow full compatibility across all BMF files. The only version indicator that we have is the first bit of a binary, which is, and must always be `0` in the current version. This bit must indicate context independence in the future.
+- We need the ability to read back and forth throughout a BMF binary. This is possible for buffers and files (via `java.io.RandomAccessFile`) and some other streaming channels, but in other cases the binary needs to be buffered before it can be read as a BMF format.
+- Currently, the sector size and compression type of a file are not stored in the BMF binary itself. BMF does not store a version number either. This does not allow full compatibility across all BMF files. The only version indicator that we have is the first bit of a binary, which is, and must always be `0` in the current version. This bit must indicate context independence and backward compatibility in the future.
 
 # Usages
 BMF files are used as a replacement of Anvil region files (`.mca` files) in Modernity-related things. They were originally designed for the world area system as a random amount of NBT tags needed to be mapped to `long` keys in a specific region. Additionally, we now save the reference chunks in BMF format too, where the `long` keys actually hold 2 `int`s that specify the X and Z coords of all stored chunks.
+
+# Future of BMF
+BMF is currently experimental, but I see a true future for this format in other applications than the Modernity. Therefore a separate library is coming for the BMF, standalone from the Modernity. This library will also bring backward compatibility, context independence and better performance to BMF.

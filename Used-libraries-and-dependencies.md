@@ -1,4 +1,4 @@
-Here you find a list of all dependencies we rely on.
+Here you find a list of all libraries and dependencies we rely on. Copyright of these libraries goes to their respective authors.
 
 # Usual dependencies
 These dependencies are dependencies we should rely on just to make the Modernity a mod at all.

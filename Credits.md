@@ -1,6 +1,8 @@
+## Authors
 ### Project creator and manager
 * RGSW/RedGalaxySW
 
+## Other Credits
 ### Super-handy software and libraries I used
 * IntellIJ CE by JetBrains for Java development
 * Minecraft Development plugin for IntellIJ by DemonWav

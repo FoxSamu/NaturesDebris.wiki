@@ -21,12 +21,8 @@ These libraries are shipped with the use of Minecraft and used by the Modernity.
 
 # External dependencies
 These dependencies do exist at runtime and may or may not be compiled within the Modernity binaries.
-* _Currently none..._
-
-# Libraries integrated within the Modernity
-These libraries are integrated and developed within the Modernity project and are available in this repository.
-* RGSW Util (unversioned, a small integrated library with utilities made by @RedGalaxySW)
-* RGSW BMF (unversioned, will soon be moved to an external library)
+* RGSW Noise (1.0.3)
+* RGSW IO (1.0)
 
 # Mod compatibility APIs
 Mods and/or mod APIs that are used to improve compatibility.

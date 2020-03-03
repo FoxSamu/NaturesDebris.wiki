@@ -1,9 +1,12 @@
 ## Authors
-### Project creator and manager
+#### Project creator and manager: RGSW/RedGalaxySW
+
+### Code, Textures, Models
 * RGSW/RedGalaxySW
 
-### Code, Textures and Models
+### Sounds
 * RGSW/RedGalaxySW
+* All people who shared some good sounds on [Freesound](https://freesound.org)
 
 ### Music
 * CJ Rhen (check his other music on [soundcloud](https://soundcloud.com/cj-rhen): it's very cool!)

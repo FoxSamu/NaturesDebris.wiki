@@ -19,5 +19,5 @@
 * GIMP for more texturing
 
 ### Special thanks
-* Liahim85 (creator of Misty World and Salty Mod) for assisting me
+* Liahim85 (creator of Misty World and Salty Mod) for support and helping to set up a small community
 * Friends and family who helped testing

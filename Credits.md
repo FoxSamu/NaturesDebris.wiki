@@ -11,7 +11,7 @@
 ### Music
 * CJ Rhen (check his other music on [soundcloud](https://soundcloud.com/cj-rhen): it's very cool!)
 
-
+***
 
 ## Other Credits
 ### Super-handy software that should be noticed
@@ -24,3 +24,4 @@
 ### Special thanks
 * Liahim85 (creator of Misty World and Salty Mod) for support and helping to set up a small community
 * Friends and family who helped testing
+* All bug reporters for reporting bugs :eyes:

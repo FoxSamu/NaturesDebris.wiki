@@ -48,17 +48,17 @@ Distribution is, regardless of the above conditions, unless the _distributor_ is
 - when the _distribution_ is distributed under another license than this license;
 - or **WHEN _RGSW_ OR ANOTHER _OWNER_ HAS/HAVE FORBIDDEN THE _DISTRIBUTOR_ OF DISTRIBUTING _THIS MOD_ OR ITS _SOURCES_ IN ANY OTHER KIND OR FORM!**.
 
-When one or more files that are covered by these terms and conditions are distributed illegally, including _sources_ and binaries, modified or not, users may freely ignore any terms and conditions that "cover" the corresponding files. If the _RGSW_ or another _owner_ asks a user to share an illegally distributed file, the user MUST share that file, regardless of the terms and conditions of the illegal _distributor_.
+When one or more files that are covered by these terms and conditions are distributed illegally, including _sources_ and binaries, modified or not, users may freely ignore any terms and conditions that "cover" the corresponding files. If _RGSW_ or another _owner_ asks a user to share an illegally distributed file, the user MUST share that file, regardless of the terms and conditions of the illegal _distributor_.
 
 ## Derivative works and/or modification
 _This mod_ and its _sources_ are provided freely and may be downloaded, decompiled and modified for private use, either with a decompiler or a bytecode editor, or by cloning the public source code into a local repository. Public _distributions_ of modified versions of _this mod_ are covered by the above statement about _distribution_, under the header "_Distribution_ and/or redistribution". **THE _OWNER_ IS NOT RESPONSIBLE FOR ANY DAMAGE CAUSED BY MODIFYING, EXECUTING, USING OR RUNNING MODIFIED VERSIONS OF _THIS MOD_ AND/OR ITS _SOURCES_!**
 
 ## _Contribution_
-_Contribution_ to _this mod_ or its _sources_ is allowed under the following conditions:
+_Contribution_ to _this mod_ and/or its _sources_ is allowed under the following conditions:
 - The _contributor_ must suggest modifications using Issues or Pull Requests on GitHub.
 - The _contributor_ must follow the contribution guidelines.
 - The _contributor_ may NOT contribute when _RGSW_ or another _owner_ has forbidden the _contributor_ to contribute.
-- The _contribution_ is not voluntary.
+- The _contribution_ must be voluntary.
 By contributing, _contributors_ automatically agree that _RGSW_ or another _owner_ shares and distributes this contribution legally.
 
 ## Signature

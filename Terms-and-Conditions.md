@@ -72,6 +72,7 @@ Unless the legal entity that receives money from _this mod_ is _RGSW_ or any leg
   - A LEGAL _FUNDING PROVIDER_ SHALL NEVER REQUIRE _USERS_ TO PAY!
 - A legal _funding provider_ that is not _RGSW_ must be able to prove they have WRITTEN permission of _RGSW_ raise money from _this mod_.
 - _RGSW_ may impose other restrictions upon legal _funding providers_ regarding the use of raised money or something else.
+
 Legal entities will NEVER get written funding permission by _RGSW_, except in VERY EXCEPTIONAL cases.
 
 ***

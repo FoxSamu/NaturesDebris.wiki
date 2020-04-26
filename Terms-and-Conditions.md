@@ -24,6 +24,7 @@ Usages of definitions are _emphasized_.
 - **MOD PACK**: A collection of _mods_ that are meant to interface with Minecraft and each other.
 - **CONTRIBUTION**: Legal modification of or the suggestion of modifications to _this mod_ and/or its _sources_.
 - **CONTRIBUTOR**: A person or other legal entity that legally modifies or suggests modifications to _this mod_ and/or its _sources_.
+- **FUNDING PROVIDER**: Someone who raises money from any part of _this mod_, via any way or kind, including but not limited to link shorteners.
 
 ## Liability
 _THE MODERNITY_ IS PROVIDED 'AS IS' WITHOUT ANY WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE _OWNER_ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH _THE MODERNITY_ OR THE USE OR OTHER DEALINGS IN _THIS MOD_.
@@ -44,7 +45,7 @@ _Distribution_ of _this mod_ or its _sources_ is strictly forbidden for every pe
 Distribution is, regardless of the above conditions, unless the _distributor_ is _RGSW_, always strictly forbidden
 - when the _distributor_ is not a person;
 - when the _owner_ does not know about the _distribution_;
-- when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly;
+- when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly (see the 'Funding' section below for exceptions);
 - when the _distribution_ is distributed under another license than this license;
 - or **WHEN _RGSW_ OR ANOTHER _OWNER_ HAS/HAVE FORBIDDEN THE _DISTRIBUTOR_ OF DISTRIBUTING _THIS MOD_ OR ITS _SOURCES_ IN ANY OTHER KIND OR FORM!**.
 
@@ -63,6 +64,15 @@ By contributing, _contributors_ automatically agree that _RGSW_ or another _owne
 
 ## Signature
 The binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _The Modernity_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
+
+## Funding
+Unless the legal entity that receives money from _this mod_ is _RGSW_ or any legal entity that got WRITTEN permission of _RGSW_ to raise money from _this mod_, raising money from _this mod_ is strictly forbidden in any way or kind, including but not limited to link shorteners like AdFly and BitLy. Any legal entity that IS allowed to raise money is only allowed to raise money under the following restrictions:
+- Money must and shall only be raised from sponsoring.
+  - Any other way of funding is strictly forbidden!
+  - A LEGAL _FUNDING PROVIDER_ SHALL NEVER REQUIRE _USERS_ TO PAY!
+- A legal _funding provider_ that is not _RGSW_ must be able to prove they have WRITTEN permission of _RGSW_ raise money from _this mod_.
+- _RGSW_ may impose other restrictions upon legal _funding providers_ regarding the use of raised money or something else.
+Legal entities will NEVER get written funding permission by _RGSW_, except in VERY EXCEPTIONAL cases.
 
 ***
 END OF TERMS AND CONDITIONS.

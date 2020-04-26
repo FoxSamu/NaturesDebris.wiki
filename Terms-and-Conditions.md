@@ -40,12 +40,13 @@ _Distribution_ of _this mod_ or its _sources_ is strictly forbidden for every pe
 - when the _distributor_ has a written and valid permission of the _owner_ and may be subject to certain terms;
 - when the _distributor_ is _RGSW_;
 - when the kind of _distribution_ is via a _mod pack_ on CurseForge, but only when the _owner_ is informed;
+- when the _distribution_ is done privately, via hardware such as external storage, via mail or via other communication platforms such as WhatsApp or Discord with the exception of public servers;
 - or when the _distribution_ is on the original CurseForge page of _The Modernity_ or the GitHub releases page of this GitHub repository.
 
 Distribution is, regardless of the above conditions, unless the _distributor_ is _RGSW_, always strictly forbidden
 - when the _distributor_ is not a person;
 - when the _owner_ does not know about the _distribution_;
-- when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or Bitly (see the 'Funding' section below for exceptions);
+- when the _distribution_ yields money or other financial profit to the _distributor_ in any way or kind, including link shorteners like AdFly or BitLy (see the 'Funding' section below for exceptions);
 - when the _distribution_ is distributed under another license than this license;
 - or **WHEN _RGSW_ OR ANOTHER _OWNER_ HAS/HAVE FORBIDDEN THE _DISTRIBUTOR_ OF DISTRIBUTING _THIS MOD_ OR ITS _SOURCES_ IN ANY OTHER KIND OR FORM!**.
 

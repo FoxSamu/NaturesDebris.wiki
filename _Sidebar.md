@@ -1,3 +1,5 @@
+**GitHub wiki may still name this mod 'The Modernity'!**
+
 **API**
 
 **Links**

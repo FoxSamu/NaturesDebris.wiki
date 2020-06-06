@@ -1,6 +1,7 @@
 # Getting started
 
-This page explains the basics for making a plugin for the Modernity.
+This page explains the basics for making a plugin for Nature's Debris/the Modernity.
+# THIS PAGE IS OUTDATED!!!!!!!!!!!!!!!!!!!!!!!
 
 ## Adding the API to the dependencies
 TODO

@@ -1,4 +1,4 @@
-The Modernity introduces a new file format which you can find in world saves under subfolders of the `md` folder. These `.bmf` files are called Binary Map Format files, and they store multiple NBT tags under 64-bits keys in one file. It's basically a region file, but with a different structure. This page gives a detailed description of BMF.
+Nature's Debris introduces a new file format which you can find in world saves under subfolders of the `md` folder. These `.bmf` files are called Binary Map Format files, and they store multiple NBT tags under 64-bits keys in one file. It's basically a region file, but with a different structure. This page gives a detailed description of BMF.
 
 The BMF implementation can be found at `src/main/java/net/rgsw/io/BMFFile.java`.
 
@@ -81,7 +81,7 @@ As you can see, the second case uses only 6 I/O operations while the first case 
 - Currently, the sector size and compression type of a file are not stored in the BMF binary itself. BMF does not store a version number either. This does not allow full compatibility across all BMF files. The only version indicator that we have is the first bit of a binary, which is, and must always be `0` in the current version. This bit must indicate context independence and backward compatibility in the future.
 
 # Usages
-BMF files are used as a replacement of Anvil region files (`.mca` files) in Modernity-related things. They were originally designed for the world area system as a random amount of NBT tags needed to be mapped to `long` keys in a specific region. Additionally, we now save the reference chunks in BMF format too, where the `long` keys actually hold 2 `int`s that specify the X and Z coords of all stored chunks.
+BMF files are used as a replacement of Anvil region files (`.mca` files) in ND-related things. They were originally designed for the world area system as a random amount of NBT tags needed to be mapped to `long` keys in a specific region. Additionally, we now save the reference chunks in BMF format too, where the `long` keys actually hold 2 `int`s that specify the X and Z coords of all stored chunks.
 
 # Future of BMF
-BMF is currently experimental, but I see a true future for this format in other applications than the Modernity. Therefore a separate library is coming for the BMF, standalone from the Modernity. This library will also bring backward compatibility, context independence and better performance to BMF.
+BMF is currently experimental, but I see a true future for this format in other applications than Nature's Debris. Therefore a separate library is coming for the BMF, standalone from Nature's Debris. This library will also bring backward compatibility, context independence and better performance to BMF.

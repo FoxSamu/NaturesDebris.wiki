@@ -1,4 +1,4 @@
-Any contribution to the Modernity is greatly appreciated. Do you want to help me making this mod: consider contributing! Every contribution makes me, and the growing community, happier.
+Any contribution to Nature's Debris is greatly appreciated. Do you want to help me making this mod: consider contributing! Every contribution makes me, and the growing community, happier.
 
 # Things that need to be done
 The following tasks are always appreciated:
@@ -21,13 +21,13 @@ Are you in making music? Then this is a task for you! I need some ambient music 
 Do you have a cool sound effect? Maybe I can use it! If you have a sound that I can possibly use, you can submit that in the [discord server](https://discord.gg/YvyzTFf). I want to know where sound effects come from (to check if they're legal to use).
 
 ## Managing the wiki
-As I'm busy with developing the mod, I don't have a lot of time to write wiki pages. You should be able to edit wiki pages when you have a Wikia account. You can find the wiki at https://the-modernity.fandom.com/wiki/The_Modernity_Wiki.
+As I'm busy with developing the mod, I don't have a lot of time to write wiki pages. You can find the wiki at https://the-modernity.fandom.com/wiki/The_Modernity_Wiki.
 
 ## Making assets (textures, models, etc.)
 If you like making models or textures, or some other kind of asset, feel free to submit some. When I like it, I'll add it to the mod (under your permission, of coarse).
 
 ## Translating the mod
-Translations are always appreciated. You can submit a translation by copying an existing translation file (you can find them at `src/main/resources/assets/modernity/lang/`), and translating it to your preferred language. I'd recommend copying `en_us.json` (US-English) which is always up to date (I update this one every mod update). When you made a translation file, submit it in an issue or pull request. If you can't upload a translation file to an issue, consider pasting it in a [gist](https://gist.github.com/), and link to it in your issue. I'll include it as soon as possible.
+Translations are always appreciated. You can submit a translation by copying an existing translation file (you can find them at `src/main/resources/assets/naturedbr/lang/`), and translating it to your preferred language. I'd recommend copying `en_us.json` (US-English) which is always up to date (I update this one every mod update). When you made a translation file, submit it in an issue or pull request. If you can't upload a translation file to an issue, consider pasting it in a [gist](https://gist.github.com/), and link to it in your issue. I'll include it as soon as possible.
 
 # Becoming a member of the development team
 Currently, I'm the only one developing this mod (me = RedGalaxyShadeWisp, aka RGSW). I can do this myself, but if you're a modder and want to be a team member, you can contact me on the [discord server](https://discord.gg/YvyzTFf) (send me a private message if you want). Before I'll make you a member, I want to get you a bit introduced in what I'm working on and which guidelines should be followed, what you may and what you may not do. If I can use your help, I'll make you a member and you'll get an official credit.

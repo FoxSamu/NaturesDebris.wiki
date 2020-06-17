@@ -10,14 +10,14 @@ Do not redistribute.
 ## Definitions
 Usages of definitions are _emphasized_.
 - **MOD**: A piece of software that interfaces with the Minecraft client and/or server to add, change or remove certain original functionality.
-- **OWNER**: The authors and/or copyright holders of _The Modernity_ and all its _sources_.
+- **OWNER**: The authors and/or copyright holders of _Nature's Debris_ and all its _sources_.
 - **RED GALAXY**: The team name of the _owner_.
-- **(THE) MODERNITY**, **THE MOD** or **THIS MOD**: The original _mod_ that is legally distributed by the _owner_ - _Red Galaxy_ - under the name "The Modernity" or any other relevant name. This is the _mod_ these terms apply to.
+- **NATURE'S DEBRIS**, **THE MOD** or **THIS MOD**: The original _mod_ that is legally distributed by the _owner_ - _Red Galaxy_ - under the name "Nature's Debris" or any other relevant name (in old versions "The Modernity"). This is the _mod_ these terms apply to.
 - **MOJANG**: Mojang A.B. - The original authors and/or copyright holders of Minecraft.
-- **USER**: End user of _The Modernity_ - A person that installs the _The Modernity_.
+- **USER**: End user of _Nature's Debris_ - A person that installs _Nature's Debris_.
 - **FORGE**: Minecraft Forge - The authors of the Forge API, or the Forge API itself.
 - **VANILLA**: The default version or behaviour of Minecraft, either client or server, without any _mod_, nor _Forge_, installed.
-- **RGSW**: The project manager, original creator and author, and a legal _owner_ of _The Modernity_.
+- **RGSW**: The project manager, original creator and author, and a legal _owner_ of _Nature's Debris_.
 - **(THE) SOURCES**: Anything that is part of the available source code of _this mod_, that is under the copyright of the _owner_.
 - **DISTRIBUTOR**: A person or other legal entity that shares and/or spreads any file that belongs to _this mod_ or its _sources_, either legally or illegally.
 - **DISTRIBUTION**: The sharing and/or spreading of any files that belong to _this mod_, including its _sources_, either legally or illegally.
@@ -27,7 +27,7 @@ Usages of definitions are _emphasized_.
 - **FUNDING PROVIDER**: Someone who raises money from any part of _this mod_, via any way or kind, including but not limited to link shorteners.
 
 ## Liability
-_THE MODERNITY_ IS PROVIDED 'AS IS' WITHOUT ANY WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE _OWNER_ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH _THE MODERNITY_ OR THE USE OR OTHER DEALINGS IN _THIS MOD_.
+_NATURE'S DEBRIS_ IS PROVIDED 'AS IS' WITHOUT ANY WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE _OWNER_ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH _NATURE'S DEBRIS_ OR THE USE OR OTHER DEALINGS IN _THIS MOD_.
 
 Unless explicitly stated in a file itself, or in a file named `NOTICE.txt`, `NOTICE.md` or `package-info.java` on behalf of the corresponding file, _RGSW_ and _Red Galaxy_ have full rights over _this mod_ and its _sources_, under the copyright terms when purchasing Minecraft (http://www.minecraft.net/copyright.jsp), despite the use of _Mojang_'s code. The use of _Forge_'s code by the _owner_ is completely legal.
 
@@ -41,7 +41,7 @@ _Distribution_ of _this mod_ or its _sources_ is strictly forbidden for every pe
 - when the _distributor_ is _RGSW_;
 - when the kind of _distribution_ is via a _mod pack_ on CurseForge, but only when the _owner_ is informed;
 - when the _distribution_ is done privately, via hardware such as external storage, via mail or via other communication platforms such as WhatsApp or Discord with the exception of public servers;
-- or when the _distribution_ is on the original CurseForge page of _The Modernity_ or the GitHub releases page of this GitHub repository.
+- or when the _distribution_ is on the original CurseForge page of _Nature's Debris_ or the GitHub releases page of this GitHub repository.
 
 Distribution is, regardless of the above conditions, unless the _distributor_ is _RGSW_, always strictly forbidden
 - when the _distributor_ is not a person;
@@ -64,7 +64,7 @@ _Contribution_ to _this mod_ and/or its _sources_ is allowed under the following
 By contributing, _contributors_ automatically agree that _RGSW_ or another _owner_ shares and distributes this contribution legally.
 
 ## Signature
-The binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _The Modernity_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
+The binaries that are released on the GitHub releases page or on the CurseForge page (see the links on the right) are signed with a digital signature. If this signature is violated on a certain binary, the _owner_ and/or _RGSW_ can assume that binary is a modified version of _Nature's Debris_, unless the signature is violated because it is expired. Usually, these modified versions are distributed illegally.
 
 ## Funding
 Unless the legal entity that receives money from _this mod_ is _RGSW_ or any legal entity that got WRITTEN permission of _RGSW_ to raise money from _this mod_, raising money from _this mod_ is strictly forbidden in any way or kind, including but not limited to link shorteners like AdFly and BitLy. Any legal entity that IS allowed to raise money is only allowed to raise money under the following restrictions:
